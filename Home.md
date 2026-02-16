@@ -45,6 +45,6 @@ npm start
 
 ## Next Steps
 
-- [Docker Deployment](Docker Deployment)
+- [Docker Deployment](https://github.com/glenc93/dasheeo/wiki/Docker-Deployment)
 - [Configuration Guide](./configuration.md)
 - [Creating Custom Widgets](./custom-widgets.md)
